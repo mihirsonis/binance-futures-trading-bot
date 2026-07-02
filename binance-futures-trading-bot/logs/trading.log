@@ -1,0 +1,13 @@
+2026-07-02 10:58:29,546 | INFO | Order Request | Symbol=BTCUSDT | Side=BUY | Type=MARKET | Quantity=0.001 | Price=MARKET
+2026-07-02 10:58:30,409 | INFO | Order Placed | OrderID=18410484727 | Status=NEW | ExecutedQty=0.0000 | AvgPrice=N/A
+2026-07-02 10:58:40,300 | INFO | Order Request | Symbol=BTCUSDT | Side=SELL | Type=LIMIT | Quantity=0.001 | Price=120000.0
+2026-07-02 10:58:41,553 | INFO | Order Placed | OrderID=18410513258 | Status=NEW | ExecutedQty=0.0000 | AvgPrice=N/A
+2026-07-02 11:47:53,891 | ERROR | Quantity must be greater than zero.
+2026-07-02 11:48:13,133 | INFO | Order Request | Symbol=BTCUSDT | Side=BUY | Type=MARKET | Quantity=0.001 | Price=MARKET
+2026-07-02 11:48:14,574 | INFO | Order Placed | OrderID=18418739166 | Status=NEW | ExecutedQty=0.0000 | AvgPrice=N/A
+2026-07-02 11:48:31,215 | INFO | Order Request | Symbol=BTCUSDT | Side=SELL | Type=LIMIT | Quantity=0.001 | Price=120000.0
+2026-07-02 11:48:32,512 | INFO | Order Placed | OrderID=18418778035 | Status=NEW | ExecutedQty=0.0000 | AvgPrice=N/A
+2026-07-02 18:56:05,720 | INFO | Order Request | Symbol=BTCUSDT | Side=BUY | Type=MARKET | Quantity=0.001 | Price=MARKET
+2026-07-02 18:56:07,424 | INFO | Order Placed | OrderID=18491375787 | Status=NEW | ExecutedQty=0.0000 | AvgPrice=N/A
+2026-07-02 18:56:17,879 | INFO | Order Request | Symbol=BTCUSDT | Side=SELL | Type=LIMIT | Quantity=0.001 | Price=120000.0
+2026-07-02 18:56:19,297 | INFO | Order Placed | OrderID=18491397666 | Status=NEW | ExecutedQty=0.0000 | AvgPrice=N/A
